@@ -11,7 +11,7 @@
 </head>
 
 <body>
-    <nav class="navbar md:navbar-expand bg-info p-6">
+    <nav class="navbar md:navbar-expand bg-success p-6">
         <div class="container-fluid">
             <a class="navbar-brand" href="index.html">Stanice</a>
             <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
@@ -56,14 +56,14 @@
 
     <section>
         <div class="container">
-            ¨<h1 class="text-center py-6">Kontakty</h1>
-            <div class="card border-subtle-info">
+            <h1 class="h3 py-6 fg-success">Kontakty</h1>
+            <div class="card border-subtle-success">
                 <div class="card-body">
                     <div class="d-flex">
   <div class="p-2 px-12 flex-fill pt-10 ">
     <table class="table table-bordered">
   <thead>
-    <tr class="table theme-info">
+    <tr class="table theme-success">
       <th scope="col">Den</th>
       <th scope="col">Provozní doba</th>
       <th scope="col">Večerní prohlídky</th>
@@ -102,7 +102,231 @@
         </div>
     </section>
 
+   
+ <div class="container py-12">
+    <section aria-labelledby="nadpis-adresa" class="mb-5">
+    <h2 class="h3 fg-success mb-4">Adresa & mapa</h2>
+    <div class="row g-4">
+      <div class="lg:col-6">
+        <div class="karta p-4 h-100">
+    <p class="mb-3"><strong>Stanice</strong><br>Riegrova 1619/12,</br> 568 02 Svitavy - Předměstí, Česko</p>
 
+          <h3 class="h6">Možnosti návštěvy</h3>
+          <ul>
+            <li>Prohlídka pouze po předchozí domluvě.</li>
+            <li>Mláďata ukazujeme až od 8. týdne věku.</li>
+            <li>Doporučená doba návštěvy 30–45 minut.</li>
+          </ul>
+
+          <h3 class="h6">Parkování</h3>
+          <ul>
+            <li>Bezplatné parkování přímo u vjezdu, 4 místa.</li>
+            <li>Příjezd z ulice</li>
+          </ul>
+
+          <h3 class="h6">Pravidla návštěvy</h3>
+          <ul class="mb-0">
+            <li>Dezinfekce rukou při vstupu.</li>
+            <li>Nevodit cizí zvířata.</li>
+            <li>Fotografovat můžete, krmit bez dohody ne.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="lg:col-6">
+        <div class="karta p-2 h-100 d-flex flex-column">
+          <iframe
+            src="https://mapy.com/s/hutazavala"
+            style="border:0; border-radius:12px; width:100%; min-height:360px; flex:1"
+            loading="lazy"
+            title="Mapa — Stanice, Pardubice"></iframe>
+          <a class="small p-2 text-decoration-none"
+             href="https://mapy.com/s/hutazavala"
+             target="_blank" rel="noopener">Otevřít v Mapách <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+ </div>
+
+<section id="formular">
+    <div class="container my-12">
+        <h2 class="fg-success pb-5">Rezervace</h2>
+        <div class="card p-10 bg-subtle-success border-2 border-success">
+             <section id="formular" aria-labelledby="nadpis-formular" class="mb-5">
+    <h2 id="nadpis-formular" class="h3 mb-4">Formulář zájemce</h2>
+    <div class="karta p-4 p-lg-5">
+      <form class="row g-3">
+
+        <div class="md:col-6">
+          <label for="jmeno" class="form-label">Jméno a příjmení *</label>
+          <input type="text" class="form-control" id="jmeno" name="jmeno" required autocomplete="name">
+          <div class="invalid-feedback">Vyplňte prosím jméno.</div>
+        </div>
+
+        <div class="md:col-6">
+          <label for="exampleFormControlInput" class="form-label mb-2">Email address</label>
+<input type="email" class="form-control" id="exampleFormControlInput">
+          <div class="invalid-feedback">Zadejte platný e-mail.</div>
+        </div>
+
+        <div class="md:col-6">
+          <label for="telefon" class="form-label">Telefon *</label>
+          <input type="tel" class="form-control" id="telefon" name="telefon"
+                 pattern="(\+420\s?)?[0-9]{3}\s?[0-9]{3}\s?[0-9]{3}" required autocomplete="tel">
+          <div class="invalid-feedback">Zadejte číslo ve formátu 777 123 456.</div>
+        </div>
+
+        <div class="md:col-6">
+          <div class="form-field">
+  <label for="exampleFormControlSelect2" class="form-label">Mám zájem o *</label>
+  <select class="form-control" id="exampleFormControlSelect2">
+    <option>Vyberte..</option>
+    <option value="1">Mládě — aktuálně k dispozici</option>
+    <option value="2">Plánovaný vrh</option>
+    <option value="3">Nevím, chci poradit</option>
+  </select>
+</div>
+          <div class="invalid-feedback">Vyberte jednu z možností.</div>
+        </div>
+
+
+
+        <div class="col-12"><p class="border-top border-success fw-semibold mb-0 mt-3">Životní podmínky</p></div>
+
+        <div class="md:col-6">
+          <div class="form-field">
+  <label for="exampleFormControlSelect2" class="form-label">Bydlení</label>
+  <select class="form-control" id="exampleFormControlSelect2">
+    <option>Vyberte…</option>
+    <option value="1">Byt</option>
+    <option value="2">Dům bez zahrady</option>
+    <option value="3">Dům se zahradou</option>
+  </select>
+</div>
+        </div>
+
+        <div class="md:col-6">
+          <label for="deti" class="form-label">Děti v domácnosti a jejich věk</label>
+          <input type="text" class="form-control" id="deti" name="deti">
+        </div>
+
+        <div class="md:col-6">
+          <label for="zvirata" class="form-label">Jiná zvířata v domácnosti</label>
+          <input type="text" class="form-control" id="zvirata" name="zvirata">
+        </div>
+
+        <div class="md:col-6">
+          <div class="form-field">
+  <label for="exampleFormControlSelect2" class="form-label">Kolik hodin denně bude zvíře samo?</label>
+  <select class="form-control" id="exampleFormControlSelect2">
+    <option>Vyberte…</option>
+    <option value="1">do 2 hodin</option>
+    <option value="2">2–5 hodin</option>
+    <option value="3">5–8 hodin</option>
+    <option value="3">více než 8 hodin</option>
+  </select>
+</div>
+        </div>
+
+        <div class="mg:col-6">
+          <label for="odkdy" class="form-label">Odkdy by mládě mohlo přijít?</label>
+          <input type="month" class="form-control" id="odkdy" name="odkdy">
+        </div>
+
+        <div class="col-12">
+          <label for="zkusenosti" class="form-label">Zkušenosti s chovem</label>
+          <textarea class="form-control" id="zkusenosti" name="zkusenosti" rows="3"></textarea>
+        </div>
+
+        <div class="col-12"><hr class="my-2"></div>
+
+        <div class="col-12">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="gdpr" name="gdpr" required>
+            <label class="form-check-label" for="gdpr">
+              Souhlasím se zpracováním osobních údajů (<a href="#">zásady ochrany osobních údajů</a>). *
+            </label>
+            <div class="invalid-feedback">Bez tohoto souhlasu nemůžeme žádost zpracovat.</div>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="rad" name="rad" required>
+            <label class="form-check-label" for="rad">
+              Seznámil/a jsem se s chovatelským řádem. *
+            </label>
+            <div class="invalid-feedback">Prosím potvrďte seznámení s řádem.</div>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <button class="btn btn-solid theme-success" type="submit">Odeslat žádost</button>
+        </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="py-12">
+    <div class="container">
+        <div class="row g-6">
+            <div class="col-6">
+    <h3 class="mb-4 fg-success">Co bude dál</h2>
+    <div class="p-4 border-success">
+      <ol class="list-unstyled">
+        <li class="d-flex gap-3 mb-4">
+          <span class="cislo fg-white">1</span>
+          <div><strong>Potvrzení přijetí</strong><p class="mb-0 text-muted">Automaticky hned po odeslání na váš e-mail.</p></div>
+        </li>
+        <li class="d-flex gap-3 mb-4">
+          <span class="cislo fg-white">2</span>
+          <div><strong>Odpověď chovatele</strong><p class="mb-0 text-muted">Do 3 pracovních dnů, e-mailem nebo telefonicky.</p></div>
+        </li>
+        <li class="d-flex gap-3 mb-4">
+          <span class="cislo fg-white">3</span>
+          <div><strong>Nezávazná návštěva</strong><p class="mb-0 text-muted">Seznámíte se se zvířaty i s námi.</p></div>
+        </li>
+        <li class="d-flex gap-3 mb-4">
+          <span class="cislo fg-white">4</span>
+          <div><strong>Rezervace a smlouva</strong><p class="mb-0 text-muted">Rezervujeme mládě a podepíšeme kupní smlouvu.</p></div>
+        </li>
+        <li class="d-flex gap-3">
+          <span class="cislo fg-white">5</span>
+          <div><strong>Předání</strong><p class="mb-0 text-muted">Mládě odjíždí k vám s dokumenty a checklistem výbavy.</p></div>
+        </li>
+      </ol>
+    </div>
+</div>
+
+<div class="col-6">
+        <h4 class="h3 fg-success">Dokument ke stažení</h4>
+        <div class="row h-50 py-3">
+            <div class="col-6">
+        <div class="card border-success">
+            <div class="card-body">
+                <h5>Kupní smlouva (vzor)</h5>
+                <p>Co je součástí smlouvy a na co si dát pozor.</p>
+                <p>PDF · 180 kB</p>
+                <a href="#" class="btn btn-solid theme-success" download>Stáhnout</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-6">
+   <div class="card border-success">
+    <div class="card-body">
+        <h5>Chovatelský řád</h5>
+        <p>Pravidla chovu, péče a odpovědnosti.</p>
+                <p>PDF · 240 kB</p>
+                <a href="#" class="btn btn-solid theme-success" download>Stáhnout</a>
+    </div>
+   </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+  </section>   
+  
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
