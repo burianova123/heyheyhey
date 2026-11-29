@@ -47,3 +47,100 @@
     background: green;
     padding: 12px;
 }
+
+.hero {
+      background: linear-gradient(rgba(20, 45, 30, .62), rgba(20, 45, 30, .62)),
+                  url(../img/458.jpg) center/cover no-repeat;
+      color: #fff;
+      width: 100%;
+    }
+
+.hero .eyebrow {
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      font-size: 1.2rem;
+      opacity: 0.85;
+    }    
+
+.zdr {
+    font-size: 3.5rem;
+}    
+
+.about-photo {
+      width: 100%;
+      height: 90%;
+      min-height: 420px;
+      object-fit: cover;
+      border-radius: 1.25rem;
+    }
+    .about-card {
+      background: #fff;
+      border-radius: 1.25rem;
+      padding: 3rem;
+    }
+    .about-card h2 {
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      line-height: 1.1;
+    }
+    .fafa {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: #4a5a50;
+    }
+
+     @media (min-width: 992px) {
+      .about-wrap { position: relative; }
+      .about-card {
+        margin-left: -6rem;          /* přesah přes fotku */
+        margin-right: -3rem;         /* přesah do okraje */
+        box-shadow: 0 1.5rem 3rem rgba(31, 92, 57, .08);
+      }
+      .about-photo { min-height: 560px; }
+    }
+    @media (max-width: 991.98px) {
+      .about-card { padding: 2rem; margin-top: -2rem; position: relative; }
+    }
+
+       :root {
+      --zh-green: #2e7d4f;
+      --zh-green-dark: #1f5c39;
+      --zh-cream: #f4f1ea;
+      --zh-text: #2c3a31;
+    }
+    body {
+      background-color: var(--zh-cream);
+      color: var(--zh-text);
+      font-family: "Inter", system-ui, sans-serif;
+    }
+    .font-serif { font-family: "Playfair Display", Georgia, serif; }
+
+.section-light {
+    background-color: #b5d5a8c7;
+}
+
+.s-box {
+      background: #fff;
+      border-radius: 1rem;
+      padding: 1.5rem;
+      height: 100%;
+      border-left: 4px solid var(--zh-green);
+    }
+
+ .vh-100 {
+    max-height: 45vh;
+ }   
+
+.avatar {
+      width: 56px; height: 56px;
+      object-fit: cover;
+      border-radius: 50%;
+    } 
+
+.tata a {
+    text-decoration: none;
+    color: #1f5c39;
+}    
+
+.papa {
+    background-color: #f4f1ea;
+}
